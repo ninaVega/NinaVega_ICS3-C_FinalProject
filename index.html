@@ -1,13 +1,87 @@
-<!DOCTYPE html>
-<html>
-<head>
-<title>Virtual Closet</title>
- <link rel="stylesheet" href="style.css">
+<!DOCTYPE html> <!--Tells browser we're using HTML5-->
+<html lang="en">
+
+<head> <!--Containsinformation about the website-->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Cher's closet</title> <!--Sets the browser tab title-->
+    
+    <link rel="stylesheet" href="style.css"> <!--Connects to CSS file-->
 </head>
-<body>
+<body> <!--What the user sees-->
 
-<h1>Virtual Closet</h1>
-<p>This is a website that will help you plan out what you're going to wear and save your favorite looks.</p>
 
+<header> <!--creates top section-->
+    <h1>CHER'S CLOSET</h1> <!--Main title-->
+
+    <nav> <!--Links in the page-->
+        <a href="#home">Home</a> <!--Clickable links-->
+        <a href="#wardrobe">My Wardrobe</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+
+<main>
+    <section id="home">
+        <p>your digital wardrobe</p>
+        <h2>Welcome to your closet</h2>
+        <p>
+            Create outfits, exploreyour style and
+            find your perfect look.
+        </p>
+        <button type="button" id="enterButton">
+            ENTER MY CLOSET
+        </button>
+    </section>
+
+    <section id="wardrobe">
+        <h2>My wardrobe</h2>
+        <p> Your fashion colletion... </p>
+        <p>Mix and match your collection:</p>
+
+            <!-- Tops Picker (Arrow Only, Options Stored in HTML) -->
+            <div class="clothing-row" id="topsRow">
+                <h3>Tops</h3>
+                <button type="button" id="prevTop">◀</button>
+
+                <ul class="item-list">
+                    <li class="item active">Yellow Plaid Blazer</li>
+                    <li class="item" hidden>White Sheer Cardigan</li>
+                    <li class="item" hidden>Fluffy Pink Sweater</li>
+                    <li class="item" hidden>Red Alaïa Top</li>
+                    <li class="item" hidden>Black Fitted Turtleneck</li>
+                </ul>
+                 <button type="button" id="nextTop">▶</button>
+            </div>
+
+            <!-- Bottoms Picker -->
+            <div class="clothing-row">
+                <h3>Bottoms</h3>
+                <button type="button" id="prevBottom">◀</button>
+
+                <ul> class="item-list"</ul>
+                <span id="bottomName">Yellow Plaid Mini Skirt</span>
+                <button type="button" id="nextBottom">▶</button>
+            </div>
+
+            <!-- Randomize Button -->
+            <button type="button" id="dressMeBtn">DRESS ME</button>
+        </section>
+    
+        <section id="about">
+        <h2>About</h2>
+        <p>
+            Inspired by Cher Horowitz's iconic 90s wardrobe computer, 
+            this digital closet helps you plan outfits effortlessly.
+        </p>
+    </section>
+
+</main>
+
+<footer>
+    <p>Cher's Closet</p>
+</footer>
+<script src="script.js"></script> <!-- Connects to JS file -->
 </body>
 </html>
