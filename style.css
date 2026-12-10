@@ -69,3 +69,51 @@ button {
     display: inline-block;
 }
 
+/* Mise en page générale */
+body {
+    font-family: 'Courier New', Courier, monospace;
+    background-color: #fff0f5; /* Rose pastel façon Clueless */
+    color: #222;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+/* Alignement horizontal des flèches et des vêtements */
+.clothing-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin: 30px auto;
+}
+
+/* Suppression des puces de la liste */
+.item-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    width: 220px; /* Largeur fixe pour éviter que les flèches bougent */
+}
+
+/* Taille uniforme des images */
+.item img {
+    width: 180px;
+    height: 200px;
+    object-fit: contain;
+}
+
+/* Style des boutons fléchés */
+button {
+    background-color: #ff69b4;
+    color: white;
+    border: 2px solid #222;
+    padding: 10px 15px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #ff1493;
+}
