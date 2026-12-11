@@ -117,3 +117,30 @@ button {
 button:hover {
     background-color: #ff1493;
 }
+
+
+
+// NOT DONE 
+
+
+.closet-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 20px;
+    max-width: 1000px;
+    margin: 20px auto 40px;
+    padding: 0 20px;
+}
+
+.closet-card {
+    border: 2px solid #222;
+    padding: 15px;
+    text-align: center;
+    background: #fff;
+}
+
+.closet-card img {
+    width: 140px;
+    height: 160px;
+    object-fit: contain;
+}
