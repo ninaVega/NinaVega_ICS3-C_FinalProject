@@ -23,6 +23,7 @@
 </header>
 
 <main>
+   <div id="mainView">
     <section id="home">
         <p>your digital wardrobe</p>
         <h2>Welcome to your closet</h2>
@@ -30,11 +31,9 @@
             Create outfits, exploreyour style and
             find your perfect look.
         </p>
-        <a href="closet.html">
-            <button type="button" id="enterButton">
-                ENTER MY CLOSET
-            </button>
-        </a>
+        <button type="button" id="enterButton">
+            ENTER MY CLOSET
+        </button>
     </section>
 
     <section id="wardrobe">
@@ -47,7 +46,7 @@
                 <h3>Tops</h3>
                 <button type="button" id="prevTop">◀</button>
 
-                                <ul class="item-list">
+                <ul class="item-list">
                     <li class="item active">
                         <img src="Black Blazer.png" alt="Black blazer">
                         <p>Black Blazer</p>
@@ -80,6 +79,7 @@
                     </li>
                     <li class="item" hidden>
                         <img src="Satin Camisole.png" alt="Satin Camisole">
+                        <p>Satin Camisole</p>
                     </li>
 
 
@@ -128,6 +128,7 @@
         <h2>About</h2>
         <p>Inspired by Cher Horowitz's iconic computerized wardrobe from Clueless.</p>
     </section>
+   </div>
 
     <section id="fullCloset" hidden>
         <button type="button" id="backButton">← Back to Home</button>
@@ -200,7 +201,7 @@
             </div>
         </div>
 
-        <!-- DRESSES -->
+                <!-- DRESSES -->
         <h3>Dresses</h3>
         <div class="closet-grid">
             <div class="closet-card">
@@ -211,21 +212,20 @@
                 <img src="Maxi Dress.png" alt="Maxi Dress">
                 <p>Maxi Dress</p>
             </div>
-              </div>
             <div class="closet-card">
                 <img src="Brown Mini Dress.png" alt="Brown Mini Dress">
                 <p>Brown Mini Dress</p>
             </div>
         </div>
 
-        <!-- SHOES -->
+                <!-- SHOES -->
         <h3>Shoes</h3>
         <div class="closet-grid">
             <div class="closet-card">
-                <img src="Black Boots.png" alt="Black Boots">
-                <p>Black Boots</p>
+                <img src="Black Boots.png" alt="Black Heels">
+                <p>Black Heels</p>
             </div>
-            <div class="closet-card">
+             <div class="closet-card">
                 <img src="White Sneakers.png" alt="White Sneakers">
                 <p>White Sneakers</p>
             </div>
@@ -235,12 +235,12 @@
         <h3>Accessories</h3>
         <div class="closet-grid">
             <div class="closet-card">
-                <img src="Beige Scarf.png" alt="Beige Scarf">
-                <p>Beige Scarf</p>
-            </div>
-            <div class="closet-card">
                 <img src="Black belt.png" alt="Black belt">
                 <p>Black belt</p>
+            </div>
+            <div class="closet-card">
+                <img src="Beige Scarf.png" alt="Beige Scarf">
+                <p>Beige Scarf</p>
             </div>
         </div>
     </section>
@@ -249,3 +249,4 @@
 <script src="script.js"></script>
 </body>
 </html>
+
