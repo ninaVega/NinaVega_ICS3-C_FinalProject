@@ -1,13 +1,15 @@
+/* General Page Layout */
 body {
-    font-family: Arial, sans-serif;
-    background-color: #fff0f0; 
+    font-family: 'Courier New', Courier, monospace;
+    background-color: #fff0f5;
     color: #222;
     margin: 0;
+    padding: 0;
     text-align: center;
 }
 
 header {
-    background-color: #ffc4da; 
+    background-color: #ffc4da;
     padding: 20px;
     border-bottom: 3px solid #222;
 }
@@ -23,92 +25,12 @@ section {
     padding: 50px 20px;
 }
 
-button {
-    background-color: #ff6b6b;
-    color: white;
-    border: 2px solid #222;
-    padding: 12px 24px;
-    font-size: 16px;
-    font-weight: bold;
-    cursor: pointer;
-}
-/* Puts Tops/Bottoms, arrows, and item name on one horizontal line */
-.clothing-row {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 15px;
-    margin-bottom: 20px;
-}
-/* Gives "Tops" and "Bottoms" the exact same width so the arrows line up straight */
-.clothing-row h3 {
-    width: 100px;
-    text-align: right;
-    margin: 0;
-}
-
-/* Makes the arrow buttons a bit more compact than the big "DRESS ME" button */
-.clothing-row button {
-    padding: 8px 14px;
-}
-
-
-/* Removes the bullet point and default spacing from the <ul> list */
-.item-list {
-    list-style: none;
-    padding: 0;
-    margin: 0;
-    width: 220px; /* Keeps the arrows from jumping when text length changes */
-    text-align: center;
-}
-
-/* Makes the Bottoms <span> match the exact width of the Tops list */
-#bottomName {
-    width: 220px;
-    text-align: center;
-    display: inline-block;
-}
-
-/* Mise en page générale */
-body {
-    font-family: 'Courier New', Courier, monospace;
-    background-color: #fff0f5; /* Rose pastel façon Clueless */
-    color: #222;
-    text-align: center;
-    margin: 0;
-    padding: 0;
-}
-
-/* Alignement horizontal des flèches et des vêtements */
-.clothing-row {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 20px;
-    margin: 30px auto;
-}
-
-/* Suppression des puces de la liste */
-.item-list {
-    list-style: none;
-    padding: 0;
-    margin: 0;
-    width: 220px; /* Largeur fixe pour éviter que les flèches bougent */
-}
-
-/* Taille uniforme des images */
-.item img {
-    width: 180px;
-    height: 200px;
-    object-fit: contain;
-}
-
-/* Style des boutons fléchés */
+/* Buttons */
 button {
     background-color: #ff69b4;
     color: white;
     border: 2px solid #222;
-    padding: 10px 15px;
+    padding: 12px 24px;
     font-size: 16px;
     font-weight: bold;
     cursor: pointer;
@@ -118,11 +40,40 @@ button:hover {
     background-color: #ff1493;
 }
 
+/* Outfit Maker Carousel */
+.clothing-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin: 30px auto;
+}
 
+.clothing-row h3 {
+    width: 100px;
+    text-align: right;
+    margin: 0;
+}
 
-// NOT DONE 
+.clothing-row button {
+    padding: 8px 14px;
+}
 
+.item-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    width: 220px;
+    text-align: center;
+}
 
+.item img {
+    width: 180px;
+    height: 200px;
+    object-fit: contain;
+}
+
+/* Full Closet Scrollable Grid */
 .closet-grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
