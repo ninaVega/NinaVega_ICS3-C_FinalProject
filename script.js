@@ -23,10 +23,6 @@ function setupCarousel(rowId, prevBtnId, nextBtnId) {
 
 
 
-// NOT DONE 
-
-
-
 // Initialize each row
 setupCarousel('topsRow', 'prevTop', 'nextTop');
 setupCarousel('bottomsRow', 'prevBottom', 'nextBottom');

@@ -1,4 +1,4 @@
-/* General Page Layout */
+
 body {
     font-family: 'Courier New', Courier, monospace;
     background-color: #fff0f5;
@@ -37,10 +37,7 @@ button {
 }
 
 button:hover {
-    background-color: #ff1493;
-}
 
-/* Outfit Maker Carousel */
 .clothing-row {
     display: flex;
     align-items: center;
@@ -73,7 +70,7 @@ button:hover {
     object-fit: contain;
 }
 
-/* Full Closet Scrollable Grid */
+/* Full Closet Grid */
 .closet-grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
